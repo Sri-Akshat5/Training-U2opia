@@ -26,12 +26,13 @@ const NavBar = () => {
   };
 
   const menuItems = [
-    { id: 1, name: "Home", path: "/" , },
+    { id: 1, name: "Home", path: "/" },
     { id: 2, name: "About", path: "/about" },
     { id: 3, name: "Projects", path: "/projects" },
     { id: 4, name: "Skills", path: "/skills" },
     { id: 5, name: "Contact", path: "/contact" },
     { id: 6, name: "Login", path: "/login" },
+    { id: 7, name: "Signup", path: "/login" },
   ];
 
   return (
